@@ -1,4 +1,3 @@
-Welcome to the ifa-birthday wiki!
 <!DOCTYPE html>
 <html lang="en">
 <head>
